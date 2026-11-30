@@ -1,4 +1,4 @@
-package druzhytskyi3.app.src.main.java.org.druzhytskyi3;
+package org.druzhytskyi3;
 
 import org.druzhytskyi3.CoffeeDrink;
 
