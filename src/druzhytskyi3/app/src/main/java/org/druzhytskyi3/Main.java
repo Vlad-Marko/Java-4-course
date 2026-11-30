@@ -1,8 +1,6 @@
 package org.druzhytskyi3;
 
-import druzhytskyi3.app.src.main.java.org.druzhytskyi3.Americano;
-import druzhytskyi3.app.src.main.java.org.druzhytskyi3.Cappuccino;
-import druzhytskyi3.app.src.main.java.org.druzhytskyi3.Latte;
+
 
 public class Main {
     public static void main(String[] args) {
