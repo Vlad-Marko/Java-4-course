@@ -1,6 +1,6 @@
 package org.druzhytskyi3;
 
-import org.druzhytskyi3.CoffeeDrink;
+
 
 public class Cappuccino extends CoffeeDrink {
 
